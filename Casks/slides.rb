@@ -1,6 +1,6 @@
 cask "slides" do
-  version "2.0.22"
-  sha256 "6726116f27f80f2b2d97af7dc6d0d77de74e849b378f351daebc2e436bde88d9"
+  version "2.0.23"
+  sha256 "0854e39b13ecb7558187f0862eec5e82cf44edd36f328fd2de997bb2e0b2ddfd"
 
   url "https://github.com/yannickpulver/slides/releases/download/#{version}/Slides-#{version}.zip"
   name "Slides"
