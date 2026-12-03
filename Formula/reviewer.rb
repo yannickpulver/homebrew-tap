@@ -1,9 +1,9 @@
 class Reviewer < Formula
   desc "Local CLI that groups a PR/MR diff with Claude Code and serves a review UI"
   homepage "https://github.com/yannickpulver/reviewer"
-  url "https://github.com/yannickpulver/reviewer/releases/download/v0.2.16/reviewer-0.2.16.tgz"
-  sha256 "a39ee0475c7da2c74745e5c4fe47a770d23b08774418b313f6b59623138da24d"
-  version "0.2.16"
+  url "https://github.com/yannickpulver/reviewer/releases/download/v0.2.17/reviewer-0.2.17.tgz"
+  sha256 "f5512b4ea483bcf5ab439e01c18648f741ed8960af9e7eeaf485897d4b347348"
+  version "0.2.17"
   license "MIT"
 
   depends_on "node"
