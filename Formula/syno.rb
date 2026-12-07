@@ -1,9 +1,9 @@
 class Syno < Formula
   desc "Search files on a Synology NAS from the command line"
   homepage "https://github.com/yannickpulver/syno"
-  url "https://github.com/yannickpulver/syno/releases/download/v0.1.0/syno-0.1.0-macos.tar.gz"
-  sha256 "c440f042676319bb7b3e56058566c28700783f7da7b0b8ffba27f509b1ad7046"
-  version "0.1.0"
+  url "https://github.com/yannickpulver/syno/releases/download/v0.2.0/syno-0.2.0-macos.tar.gz"
+  sha256 "9496cb09b0105aa0ed8f9d94351f58e2b6d6ba88080897cbc861c82ec8092873"
+  version "0.2.0"
   license "MIT"
 
   depends_on :macos
