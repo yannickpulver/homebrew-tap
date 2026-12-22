@@ -1,28 +1,24 @@
 class Budget < Formula
   desc "Command-line client for the self-hosted budget app"
   homepage "https://github.com/yannickpulver/budget"
-  version "0.3.5"
+  version "0.3.9"
   license "MIT"
 
   on_macos do
-    on_arm do
-      url "https://github.com/yannickpulver/budget/releases/download/v0.3.5/budget-0.3.5-darwin-arm64.tar.gz"
-      sha256 "48117a6c237bad8e38a7ce39a52a0e1a27c0058f1c4f6ebf2c14e3b34f619c34"
-    end
-    on_intel do
-      url "https://github.com/yannickpulver/budget/releases/download/v0.3.5/budget-0.3.5-darwin-x64.tar.gz"
-      sha256 "6d24b24b7bc8e012c2c07005aad045fbc31d82b8a49d5b300d3268bb5bba8268"
-    end
+    url "https://github.com/yannickpulver/budget/releases/download/v0.3.9/budget-0.3.9-darwin-arm64.tar.gz"
+    sha256 "224421a88a26eb3dab33f7301b88e3e194f6bf7a5a1ee50a9b962163b0a31698"
+
+    depends_on arch: :arm64
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yannickpulver/budget/releases/download/v0.3.5/budget-0.3.5-linux-arm64.tar.gz"
-      sha256 "31b327a09943dd8b3caef41be3ee9c6816f23455681e5c382c883fa34ce503d1"
+      url "https://github.com/yannickpulver/budget/releases/download/v0.3.9/budget-0.3.9-linux-arm64.tar.gz"
+      sha256 "fabcdb6e38a6d91c136e86304b68847c7877cc4f581c0242465aea099da8e2f8"
     end
     on_intel do
-      url "https://github.com/yannickpulver/budget/releases/download/v0.3.5/budget-0.3.5-linux-x64.tar.gz"
-      sha256 "54ccc92ed3b434a255f883c23a3e068bc59d3da0fccc626443ecf972a87b719e"
+      url "https://github.com/yannickpulver/budget/releases/download/v0.3.9/budget-0.3.9-linux-x64.tar.gz"
+      sha256 "9b5e6e4927d05b36cf3b9bf068ac97e43fca308d2b8d9c3e366e6400d0f85ca0"
     end
   end
 
