@@ -1,6 +1,6 @@
 cask "copier" do
-  version "2.0.20"
-  sha256 "9f432c8084c16136abf6244fdfb01b4b3146c15d6db8e2decda3a1083e21dc77"
+  version "2.0.21"
+  sha256 "5a3b3f6bf4b49b6030000cdc64cb80932dde905895cd66b242efe6086e1fbe55"
 
   url "https://github.com/yannickpulver/copier/releases/download/v#{version}/Copier-#{version}.zip"
   name "copier"
@@ -12,6 +12,8 @@ cask "copier" do
   depends_on macos: ">= :tahoe"
 
   app "Copier.app"
+  # The app's own binary is also the command line tool.
+  binary "#{appdir}/Copier.app/Contents/MacOS/Copier", target: "copier"
 
   zap trash: [
     "~/Library/Preferences/com.yannickpulver.copier.plist",
