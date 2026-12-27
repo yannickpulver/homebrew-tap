@@ -1,6 +1,6 @@
 cask "copier" do
-  version "2.0.21"
-  sha256 "5a3b3f6bf4b49b6030000cdc64cb80932dde905895cd66b242efe6086e1fbe55"
+  version "2.0.22"
+  sha256 "51e68f35110d893451813e4fb329afb9448ab4a273edc0de86ba6d5e970c6715"
 
   url "https://github.com/yannickpulver/copier/releases/download/v#{version}/Copier-#{version}.zip"
   name "copier"
