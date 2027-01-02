@@ -1,6 +1,6 @@
 cask "raw-viewer" do
-  version "0.5.24"
-  sha256 "44aa113853e9d47516f04cdd41ea21368266a9d85f1ef4d5837ce64ab4ee0946"
+  version "0.5.25"
+  sha256 "0c42c47936425683acb69344a66990e88836a7a309544111e997519fb466bed3"
 
   url "https://github.com/yannickpulver/raw-viewer/releases/download/v#{version}/RAW-Viewer.zip"
   name "RAW Viewer"
